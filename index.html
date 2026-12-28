@@ -3,12 +3,17 @@
   <head>
     <meta charset="UTF-8" />
     <link rel="stylesheet" href="./src/styles/main.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@14.0.1/swiper-bundle.min.css"
+    />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
     <title>صفحه اصلی دیجی‌کالا</title>
   </head>
   <body>
     <!--HEADER-->
-    <header class="w-[100%] h-[168px] bg-auto">
+    <header class="w-[100%] h-[120px] md:h-[168px] bg-auto">
       <div class="w-[100%] h-[35px] md:h-[60px] bg-[#2b2b2b]"></div>
       <div
         class="header__mobile md:hidden w-full h-[84px] flex flex-col justify-center items-center bg-[#f2f2f2] px-[16px] pt-[10px]"
@@ -388,6 +393,38 @@
       </div>
     </header>
     <!--HEADER-->
+    <!--slider-->
+    <div class="hero__slider w-screen h-[180px] md:h-[400px]">
+      <div class="swiper mySwiper">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide">Slide 1</div>
+          <div class="swiper-slide">Slide 2</div>
+          <div class="swiper-slide">Slide 3</div>
+          <div class="swiper-slide">Slide 4</div>
+          <div class="swiper-slide">Slide 5</div>
+          <div class="swiper-slide">Slide 6</div>
+          <div class="swiper-slide">Slide 7</div>
+          <div class="swiper-slide">Slide 8</div>
+          <div class="swiper-slide">Slide 9</div>
+        </div>
+        <div class="swiper-pagination"></div>
+        <div class="swiper-button-next"></div>
+        <div class="swiper-button-prev"></div>
+      </div>
+    </div>
+    <!--slider-->
+    <script src="./node_modules/swiper/swiper-bundle.min.js"></script>
+    <script>
+      var swiper = new Swiper(".mySwiper", {
+        navigation: {
+          nextEl: ".swiper-button-next",
+          prevEl: ".swiper-button-prev",
+        },
+        pagination: {
+          el: ".swiper-pagination",
+        },
+      });
+    </script>
     <script src="./src/scripts/main.ts"></script>
   </body>
 </html>
