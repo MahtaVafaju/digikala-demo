@@ -16,7 +16,7 @@
     <header class="w-[100%] h-[120px] md:h-[168px] bg-auto">
       <div class="w-[100%] h-[35px] md:h-[60px] bg-[#2b2b2b]"></div>
       <div
-        class="header__mobile md:hidden w-full h-[84px] flex flex-col justify-center items-center bg-[#f2f2f2] px-[16px] pt-[10px]"
+        class="header__mobile md:hidden w-full h-[84px] flex flex-col justify-center items-center bg-[#f2f2f2] px-[16px] pt-[10px] border-0"
       >
         <div
           class="header__mobile__top w-full h-[40px] flex justify-between items-center"
@@ -33,7 +33,7 @@
           </a>
         </div>
         <div
-          class="header__mobile__bottom w-full h-[40px] flex justify-start items-center"
+          class="header__mobile__bottom w-full h-[40px] flex justify-start items-center border-0"
         >
           <a
             class="header__location__button h-[inherit] w-[130px] cursor-pointer"
@@ -257,8 +257,9 @@
             </h1>
           </div>
           <nav class="header__menu__nav flex h-[40px] items-center">
-            <a               href=""
-              class="flex gap-[2px] items-center justify-between px-[12px] hover:border-b-5 hover:border-red-600 box-border transition-all ease-linear delay-100"
+            <a
+              href=""
+              class="flex gap-[2px] items-center justify-between px-[12px]"
             >
               <svg
                 width="25px"
@@ -426,14 +427,13 @@
                 پرفروش ترین ها
               </h1>
             </a>
-            <div class="bg-gray-300 w-[1px] h-[20px] "></div>
+            <div class="bg-gray-300 w-[1px] h-[20px]"></div>
             <a
               href=""
               class="flex gap-[5px] items-center justify-between px-[12px]"
             >
-            
               <h1 class="font-normal text-[13px] text-[#5b5b5b] leading-[40px]">
-            در دیجی کالا بفروشید!
+                در دیجی کالا بفروشید!
               </h1>
             </a>
           </nav>
@@ -473,22 +473,44 @@
     </header>
     <!--HEADER-->
     <!--slider-->
-    <div class="hero__slider w-screen h-[180px] md:h-[400px]">
+    <div
+      class="hero__slider w-screen h-[180px] md:h-[400px] px-[5px] md:px-0 md:bg-none bg-[#F2F2F2] py-[12px] md:py-0 box-border"
+    >
       <div class="swiper mySwiper">
         <div class="swiper-wrapper">
-          <div class="swiper-slide">Slide 1</div>
-          <div class="swiper-slide">Slide 2</div>
-          <div class="swiper-slide">Slide 3</div>
-          <div class="swiper-slide">Slide 4</div>
-          <div class="swiper-slide">Slide 5</div>
-          <div class="swiper-slide">Slide 6</div>
-          <div class="swiper-slide">Slide 7</div>
-          <div class="swiper-slide">Slide 8</div>
-          <div class="swiper-slide">Slide 9</div>
+          <div class="swiper-slide">
+            <img
+              class="rounded-[16px] md:rounded-none"
+              src="./src/assets/images/posters/poster1.png"
+              alt=""
+            />
+          </div>
+          <div class="swiper-slide">
+            <img
+              class="rounded-[16px] md:rounded-none"
+              src="./src/assets/images/posters/poster2.png"
+              alt=""
+            />
+          </div>
+          <div class="swiper-slide">
+            <img
+              class="rounded-[16px] md:rounded-none"
+              src="./src/assets/images/posters/poster3.png"
+              alt=""
+            />
+          </div>
+          <div class="swiper-slide">
+            <img
+              class="rounded-[16px] md:rounded-none"
+              src="./src/assets/images/posters/poster4.png"
+              alt=""
+            />
+          </div>
         </div>
-        <div class="swiper-pagination"></div>
-        <div class="swiper-button-next"></div>
-        <div class="swiper-button-prev"></div>
+        <div class="swiper-pagination hidden"></div>
+
+        <div class="swiper-button-next hidden"></div>
+        <div class="swiper-button-prev hidden"></div>
       </div>
     </div>
     <!--slider-->
@@ -3198,6 +3220,8 @@
     <script src="./node_modules/swiper/swiper-bundle.min.js"></script>
     <script>
       var swiper = new Swiper(".mySwiper", {
+        loop: true,
+
         navigation: {
           nextEl: ".swiper-button-next",
           prevEl: ".swiper-button-prev",
